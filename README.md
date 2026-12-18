@@ -1,11 +1,43 @@
-# Volt
+<p align="center">
+  <img src="design/readme%20images/Electrified_Storm_Over_Mountain_Peaks.png" alt="Volt" width="100%">
+</p>
 
-A minimal, offline-first music player for Android. Volt plays the music already on your phone: no ads, no accounts, no subscriptions, no internet connection required.
+<p align="center">
+  <img src="design/readme%20images/Volt_Logo_Lightning_Icon.png" alt="Volt icon" width="96">
+</p>
 
-Built with Kotlin, Jetpack Compose and AndroidX Media3, in a black and yellow design.
+<h3 align="center">A minimal, offline-first music player for Android.</h3>
 
-<!-- Add screenshots here, e.g. a row of Home / Now Playing / Library / Search -->
-<p align="center"><img src="https://github.com/aliiakbarkhan/volt/blob/main/design/readme%20images/Electrified%20Storm%20Over%20Mountain%20Peaks.png">
+<p align="center">
+  No ads. No accounts. No subscriptions. No internet required.<br>
+  Volt plays the music already on your phone.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-FFD600?style=flat&logo=kotlin&logoColor=080808" alt="Kotlin">
+  <img src="https://img.shields.io/badge/Jetpack%20Compose-FFD600?style=flat&logo=jetpackcompose&logoColor=080808" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Media3%20ExoPlayer-FFD600?style=flat&logo=android&logoColor=080808" alt="Media3 ExoPlayer">
+  <img src="https://img.shields.io/badge/Offline-first-080808?style=flat" alt="Offline first">
+</p>
+
+<p align="center">
+  <img src="design/readme%20images/VOLT__Stormlit_Music_Wallpaper.png" alt="Volt app screens" width="100%">
+</p>
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="design/readme%20images/Transparent_Music_App_Phone_Mockup.png" width="240" alt="Home"></td>
+    <td align="center"><img src="design/readme%20images/Dark_Music_Search_App_on_Gold_Smartphone.png" width="240" alt="Search"></td>
+    <td align="center"><img src="design/readme%20images/Solaris_Drift_Music_Player_Cutout.png" width="240" alt="Now Playing"></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Home</b></td>
+    <td align="center"><b>Search</b></td>
+    <td align="center"><b>Now Playing</b></td>
+  </tr>
+</table>
 
 ## Features
 
@@ -36,6 +68,12 @@ Built with Kotlin, Jetpack Compose and AndroidX Media3, in a black and yellow de
 
 ## Design
 
+Volt uses a black and yellow theme. Yellow is reserved for active and important elements, and layouts stay spacious, with no extra borders, gradients or shadows.
+
+<p align="center">
+  <img src="design/readme%20images/Best.png" alt="Search, Now Playing and Home screens" width="100%">
+</p>
+
 | Role | Colour |
 |---|---|
 | Background | `#080808` |
@@ -43,8 +81,6 @@ Built with Kotlin, Jetpack Compose and AndroidX Media3, in a black and yellow de
 | Accent | `#FFD600` |
 | Primary text | `#FFFFFF` |
 | Secondary text | `#A3A3A3` |
-
-Yellow is used only for active and important elements. Layouts are spacious, with no extra borders, gradients or shadows.
 
 ## Tech stack
 
@@ -75,6 +111,7 @@ app/src/main/java/.../volt/
 │   ├── navigation/  # Navigation graph and bottom bar
 │   └── theme/       # Colours, typography, theme
 └── VoltApplication.kt
+design/            # Design references and README images
 ```
 
 > Adjust the package paths above to match the repository.
