@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="https://github.com/aliiakbarkhan/volt/blob/main/design/readme%20images/Electrified%20Storm%20Over%20Mountain%20Peaks.png" alt="Volt" width="100%">
-</p>
-
-<p align="center">
   <img src="https://github.com/aliiakbarkhan/volt/blob/main/design/readme%20images/Volt%20Logo%20Lightning%20Icon.png" alt="Volt icon" width="96">
 </p>
 
@@ -21,8 +17,9 @@
 </p>
 
 <p align="center">
-  <img src="https://github.com/aliiakbarkhan/volt/blob/main/design/readme%20images/VOLT_%20Stormlit%20Music%20Wallpaper.png" alt="Volt app screens" width="100%">
+  <img src="https://github.com/aliiakbarkhan/volt/blob/main/design/readme%20images/Electrified%20Storm%20Over%20Mountain%20Peaks.png" alt="Volt" width="100%">
 </p>
+
 
 ## Screenshots
 
