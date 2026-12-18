@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="design/readme%20images/Electrified_Storm_Over_Mountain_Peaks.png" alt="Volt" width="100%">
+  <img src="https://github.com/aliiakbarkhan/volt/blob/main/design/readme%20images/Electrified%20Storm%20Over%20Mountain%20Peaks.png" alt="Volt" width="100%">
 </p>
 
 <p align="center">
