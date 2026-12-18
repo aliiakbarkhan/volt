@@ -5,7 +5,7 @@ A minimal, offline-first music player for Android. Volt plays the music already 
 Built with Kotlin, Jetpack Compose and AndroidX Media3, in a black and yellow design.
 
 <!-- Add screenshots here, e.g. a row of Home / Now Playing / Library / Search -->
-<!-- <p align="center"><img src="docs/screenshots/home.png" width="200"> <img src="docs/screenshots/now-playing.png" width="200"></p> -->
+<p align="center"><img src="https://github.com/aliiakbarkhan/volt/blob/main/design/readme%20images/Electrified%20Storm%20Over%20Mountain%20Peaks.png">
 
 ## Features
 
