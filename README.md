@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="design/readme%20images/Volt_Logo_Lightning_Icon.png" alt="Volt icon" width="96">
+  <img src="https://github.com/aliiakbarkhan/volt/blob/main/design/readme%20images/Volt%20Logo%20Lightning%20Icon.png" alt="Volt icon" width="96">
 </p>
 
 <h3 align="center">A minimal, offline-first music player for Android.</h3>
@@ -21,16 +21,16 @@
 </p>
 
 <p align="center">
-  <img src="design/readme%20images/VOLT__Stormlit_Music_Wallpaper.png" alt="Volt app screens" width="100%">
+  <img src="https://github.com/aliiakbarkhan/volt/blob/main/design/readme%20images/VOLT_%20Stormlit%20Music%20Wallpaper.png" alt="Volt app screens" width="100%">
 </p>
 
 ## Screenshots
 
 <table>
   <tr>
-    <td align="center"><img src="design/readme%20images/Transparent_Music_App_Phone_Mockup.png" width="240" alt="Home"></td>
-    <td align="center"><img src="design/readme%20images/Dark_Music_Search_App_on_Gold_Smartphone.png" width="240" alt="Search"></td>
-    <td align="center"><img src="design/readme%20images/Solaris_Drift_Music_Player_Cutout.png" width="240" alt="Now Playing"></td>
+    <td align="center"><img src="https://github.com/aliiakbarkhan/volt/blob/main/design/readme%20images/Transparent%20Music%20App%20Phone%20Mockup.png" width="240" alt="Home"></td>
+    <td align="center"><img src="https://github.com/aliiakbarkhan/volt/blob/main/design/readme%20images/Dark%20Music%20Search%20App%20on%20Gold%20Smartphone.png" width="240" alt="Search"></td>
+    <td align="center"><img src="https://github.com/aliiakbarkhan/volt/blob/main/design/readme%20images/Solaris%20Drift%20Music%20Player%20Cutout.png" width="240" alt="Now Playing"></td>
   </tr>
   <tr>
     <td align="center"><b>Home</b></td>
@@ -96,25 +96,6 @@ Volt uses a black and yellow theme. Yellow is reserved for active and important 
 | Navigation | Navigation Compose |
 | Images | Coil |
 | Folder access | Storage Access Framework |
-
-## Project structure
-
-```
-app/src/main/java/.../volt/
-├── data/          # Room entities, DAOs, repositories, settings
-├── scanner/       # Folder scanning and metadata extraction
-├── playback/      # MediaSessionService, player and queue management
-├── di/            # Hilt modules
-├── ui/
-│   ├── components/  # Reusable composables (mini player, song rows, etc.)
-│   ├── screens/     # Home, Search, Library, Now Playing, Playlists, Profile
-│   ├── navigation/  # Navigation graph and bottom bar
-│   └── theme/       # Colours, typography, theme
-└── VoltApplication.kt
-design/            # Design references and README images
-```
-
-> Adjust the package paths above to match the repository.
 
 ## Getting started
 
