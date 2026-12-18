@@ -147,18 +147,6 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 
 Volt makes no network requests and collects no data.
 
-## Known limitations
-
-- Debug builds only. No signed release build is provided yet.
-- Scan time on very large libraries depends on how much metadata your files contain.
-- Embedded artwork is read from file tags. Folder images such as `cover.jpg` may not be picked up.
-
-> Update this section to reflect what you find while testing.
-
 ## Contributing
 
 Issues and pull requests are welcome. For larger changes, please open an issue first to discuss what you'd like to change.
-
-## License
-
-Add a license (for example MIT) and a `LICENSE` file, then reference it here.
