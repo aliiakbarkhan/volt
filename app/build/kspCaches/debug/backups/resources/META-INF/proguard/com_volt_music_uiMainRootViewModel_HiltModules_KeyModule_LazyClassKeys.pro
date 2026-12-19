@@ -1,0 +1,2 @@
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.MainRootViewModel
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.MainRootViewModel

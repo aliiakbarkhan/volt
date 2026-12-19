@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="volt_background">#080808</color>
+    <color name="volt_primary">#FFD600</color>
+    <color name="volt_surface_container">#171717</color>
+    <string name="app_name">Volt</string>
+    <style name="Theme.Volt" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/volt_background</item>
+        <item name="android:statusBarColor">@color/volt_background</item>
+        <item name="android:navigationBarColor">@color/volt_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

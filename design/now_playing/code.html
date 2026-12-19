@@ -1,0 +1,214 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Now Playing — Volt</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFD600',
+        'on-primary': '#080808',
+        'secondary': '#171717',
+        'on-secondary': '#FFFFFF',
+        'tertiary': '#A3A3A3',
+        'on-tertiary': '#080808',
+        'surface': '#080808',
+        'on-surface': '#FFFFFF',
+        'surface-container': '#171717',
+        'on-surface-container': '#FFFFFF',
+        'on-surface-variant': '#A3A3A3',
+        'outline': '#262626',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-surface flex flex-col justify-between px-page-margin pt-6 pb-8" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Contextual Bar -->
+    <header class="flex items-center justify-between">
+      <a href="../home/Home.html" aria-label="Collapse Now Playing" class="w-10 h-10 -ml-2 rounded-full flex items-center justify-center text-on-surface hover:text-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[24px]">keyboard_arrow_down</span>
+      </a>
+      <div class="flex flex-col items-center">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant uppercase tracking-wider">Playing from folder</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Music / Electronic</span>
+      </div>
+      <button id="top-more-btn" type="button" aria-label="Track options" class="w-10 h-10 -mr-2 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+        <span class="material-symbols-outlined text-[22px]">more_vert</span>
+      </button>
+    </header>
+
+    <!-- Main Player Content -->
+    <main class="flex flex-col gap-gutter-xl my-auto py-6">
+
+      <!-- Large Centered Square Album Artwork -->
+      <div class="w-full aspect-square rounded-md overflow-hidden bg-surface-container">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5YPTRvxjDViY0e3HDRTj5j834L75jh9qSowFu-zSS2PuVThSsb5oG3TjQPcSuh9zPRfpdV1CzogfiYJhouZXXrNW3XIugXWpmjFhe18HNgCMa1tJBtmBf8pQy8o0l_JSal0d4gtE3Yfl1mKGJ49jneF4s9ISmo8V58IgrvP1wtrnBHrM4MVBpi5RtkGf_DoGzDThuLJ3szGjNpwZ18L1wfmcFXs7U-aSJf8QJFYgT3EzXxn2Vjy_b" alt="Solaris Drift album artwork" class="w-full h-full object-cover">
+      </div>
+
+      <!-- Track Title, Artist & Favorite -->
+      <div class="flex items-center justify-between gap-gutter-md">
+        <div class="min-w-0 flex-1 flex flex-col gap-1">
+          <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-primary leading-tight">Solaris Drift</h1>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Marek Vance</p>
+        </div>
+        <!-- COMPONENT: button-icon-active -->
+        <button id="fav-btn" data-component-id="button-icon-active" data-component-type="button" data-component-variant="icon" type="button" aria-label="Remove from favorites" aria-pressed="true" class="w-11 h-11 rounded-full flex items-center justify-center text-primary transition-transform duration-state-change active:scale-95">
+          <span id="fav-icon" class="material-symbols-outlined text-[24px]" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+        </button>
+      </div>
+
+      <!-- Yellow Playback Progress Bar -->
+      <div class="flex flex-col gap-gutter-sm">
+        <div id="progress-track" role="slider" aria-label="Playback position" aria-valuemin="0" aria-valuemax="222" aria-valuenow="84" tabindex="0" class="w-full h-1.5 rounded-full bg-outline cursor-pointer relative flex items-center">
+          <div id="progress-fill" class="h-full rounded-full bg-primary w-[38%] relative">
+            <span class="w-3 h-3 rounded-full bg-primary absolute right-0 top-1/2 -translate-y-1/2 translate-x-1/2 block"></span>
+          </div>
+        </div>
+        <div class="flex items-center justify-between">
+          <span id="time-elapsed" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">1:24</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">3:42</span>
+        </div>
+      </div>
+
+      <!-- Transport Controls -->
+      <div class="flex items-center justify-between">
+        <button id="shuffle-btn" type="button" aria-label="Toggle shuffle" aria-pressed="true" class="w-10 h-10 rounded-full flex items-center justify-center text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]">shuffle</span>
+        </button>
+
+        <button id="prev-btn" type="button" aria-label="Previous track" class="w-12 h-12 rounded-full flex items-center justify-center text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[32px]" style="font-variation-settings: &#39;FILL&#39; 1;">skip_previous</span>
+        </button>
+
+        <!-- COMPONENT: button-icon-play -->
+        <button id="main-play-btn" data-component-id="button-icon-play" data-component-type="button" data-component-variant="icon" type="button" aria-label="Pause playback" class="w-16 h-16 rounded-full bg-primary text-on-primary flex items-center justify-center transition-transform duration-state-change active:scale-95">
+          <span id="main-play-icon" class="material-symbols-outlined text-[34px]" style="font-variation-settings: &#39;FILL&#39; 1;">pause</span>
+        </button>
+
+        <button id="next-btn" type="button" aria-label="Next track" class="w-12 h-12 rounded-full flex items-center justify-center text-on-surface hover:text-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[32px]" style="font-variation-settings: &#39;FILL&#39; 1;">skip_next</span>
+        </button>
+
+        <button id="repeat-btn" type="button" aria-label="Toggle repeat" aria-pressed="false" class="w-10 h-10 rounded-full flex items-center justify-center text-on-surface-variant hover:text-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]">repeat</span>
+        </button>
+      </div>
+
+    </main>
+
+    <!-- Bottom Queue & Audio Format Row -->
+    <footer class="flex items-center justify-between pt-2">
+      <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">24-bit · 48 kHz FLAC</span>
+      <button id="queue-btn" type="button" class="inline-flex items-center gap-gutter-sm rounded-full bg-surface-container px-4 py-2 text-on-surface hover:text-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">queue_music</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md">Queue</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    const playBtn = document.getElementById('main-play-btn');
+    const playIcon = document.getElementById('main-play-icon');
+    let playing = true;
+    playBtn?.addEventListener('click', () => {
+      playing = !playing;
+      playIcon.textContent = playing ? 'pause' : 'play_arrow';
+      playBtn.setAttribute('aria-label', playing ? 'Pause playback' : 'Resume playback');
+    });
+
+    const favBtn = document.getElementById('fav-btn');
+    const favIcon = document.getElementById('fav-icon');
+    let liked = true;
+    favBtn?.addEventListener('click', () => {
+      liked = !liked;
+      favBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      favBtn.classList.toggle('text-primary', liked);
+      favBtn.classList.toggle('text-on-surface-variant', !liked);
+      favIcon.style.fontVariationSettings = liked ? "'FILL' 1" : "'FILL' 0";
+    });
+
+    const shuffleBtn = document.getElementById('shuffle-btn');
+    let shuffled = true;
+    shuffleBtn?.addEventListener('click', () => {
+      shuffled = !shuffled;
+      shuffleBtn.setAttribute('aria-pressed', shuffled ? 'true' : 'false');
+      shuffleBtn.classList.toggle('text-primary', shuffled);
+      shuffleBtn.classList.toggle('text-on-surface-variant', !shuffled);
+    });
+
+    const repeatBtn = document.getElementById('repeat-btn');
+    let repeating = false;
+    repeatBtn?.addEventListener('click', () => {
+      repeating = !repeating;
+      repeatBtn.setAttribute('aria-pressed', repeating ? 'true' : 'false');
+      repeatBtn.classList.toggle('text-primary', repeating);
+      repeatBtn.classList.toggle('text-on-surface-variant', !repeating);
+    });
+  </script>
+
+
+</body></html>

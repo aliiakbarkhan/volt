@@ -1,0 +1,421 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Library — Volt</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFD600',
+        'on-primary': '#080808',
+        'secondary': '#171717',
+        'on-secondary': '#FFFFFF',
+        'tertiary': '#A3A3A3',
+        'on-tertiary': '#080808',
+        'surface': '#080808',
+        'on-surface': '#FFFFFF',
+        'surface-container': '#171717',
+        'on-surface-container': '#FFFFFF',
+        'on-surface-variant': '#A3A3A3',
+        'outline': '#262626',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-surface flex flex-col relative pb-[140px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="px-page-margin pt-6 pb-4 flex items-center justify-between">
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Your Library</h1>
+      <button id="header-folder-btn" type="button" aria-label="Select music folder" class="w-9 h-9 rounded-full bg-surface-container flex items-center justify-center text-on-surface hover:text-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-[20px]">create_new_folder</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin flex flex-col gap-gutter-xl">
+
+      <!-- Local Music Folder & Scanner Card -->
+      <!-- COMPONENT: card-action -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-md bg-surface-container p-4 flex flex-col gap-gutter-md">
+        <header class="flex items-start justify-between gap-gutter-md">
+          <div class="flex flex-col gap-0.5 min-w-0">
+            <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Music folder</h2>
+            <p id="folder-path-text" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant break-all">/storage/emulated/0/Music</p>
+          </div>
+          <span class="material-symbols-outlined text-[22px] text-primary flex-shrink-0" aria-hidden="true">folder</span>
+        </header>
+        <p id="scan-status-text" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">1,248 tracks organized · Auto-scan on</p>
+        <footer class="flex items-center gap-gutter-sm pt-1">
+          <!-- COMPONENT: button-with-icon -->
+          <button id="scan-folder-btn" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-1.5 rounded-full bg-primary text-on-primary px-4 py-2 font-label text-label-md transition-opacity duration-state-change hover:opacity-90">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">refresh</span>
+            <span id="scan-btn-label" data-design-text-token="label-md">Scan folder</span>
+          </button>
+          <!-- COMPONENT: button-secondary -->
+          <button id="change-folder-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center rounded-full bg-surface text-on-surface px-4 py-2 font-label text-label-md transition-colors duration-state-change hover:bg-outline">
+            <span data-design-text-token="label-md">Select folder</span>
+          </button>
+        </footer>
+      </article>
+
+      <!-- Category Tabs + Sorting -->
+      <section class="flex flex-col gap-gutter-md" aria-label="Library categories">
+        <div class="flex items-center gap-gutter-sm overflow-x-auto no-scrollbar" role="tablist" aria-label="Library sections">
+          <button type="button" role="tab" aria-selected="true" data-tab="songs" class="lib-tab rounded-full bg-primary text-on-primary px-4 py-1.5 font-label text-label-md flex-shrink-0">Songs</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="albums" class="lib-tab rounded-full bg-surface-container text-on-surface px-4 py-1.5 font-label text-label-md flex-shrink-0">Albums</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="artists" class="lib-tab rounded-full bg-surface-container text-on-surface px-4 py-1.5 font-label text-label-md flex-shrink-0">Artists</button>
+          <button type="button" role="tab" aria-selected="false" data-tab="playlists" class="lib-tab rounded-full bg-surface-container text-on-surface px-4 py-1.5 font-label text-label-md flex-shrink-0">Playlists</button>
+        </div>
+
+        <div class="flex items-center justify-between pt-1">
+          <span id="lib-count" data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">1,248 songs</span>
+          <button id="sort-toggle-btn" type="button" class="inline-flex items-center gap-1 text-on-surface-variant hover:text-on-surface">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">swap_vert</span>
+            <span id="sort-label" data-design-text-token="label-md" class="font-label text-label-md">Recently added</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Songs Panel -->
+      <section id="panel-songs" class="lib-panel" aria-label="Songs list">
+        <!-- COMPONENT: list-two-line -->
+        <ul data-component-id="list-two-line" data-component-type="list" data-component-variant="two-line" class="flex flex-col gap-gutter-md">
+          <li class="flex items-center gap-gutter-md">
+            <a href="../now-playing/NowPlaying.html" class="flex items-center gap-gutter-md flex-1 min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5YPTRvxjDViY0e3HDRTj5j834L75jh9qSowFu-zSS2PuVThSsb5oG3TjQPcSuh9zPRfpdV1CzogfiYJhouZXXrNW3XIugXWpmjFhe18HNgCMa1tJBtmBf8pQy8o0l_JSal0d4gtE3Yfl1mKGJ49jneF4s9ISmo8V58IgrvP1wtrnBHrM4MVBpi5RtkGf_DoGzDThuLJ3szGjNpwZ18L1wfmcFXs7U-aSJf8QJFYgT3EzXxn2Vjy_b" alt="Solaris Drift" class="w-12 h-12 rounded-sm object-cover bg-surface-container flex-shrink-0">
+              <div class="min-w-0 flex-1 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-primary">Solaris Drift</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Marek Vance · 3:42 · FLAC</span>
+              </div>
+            </a>
+            <button type="button" aria-label="Track options for Solaris Drift" class="w-9 h-9 flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-[20px]">more_vert</span>
+            </button>
+          </li>
+
+          <li class="flex items-center gap-gutter-md">
+            <a href="../now-playing/NowPlaying.html" class="flex items-center gap-gutter-md flex-1 min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBRujUZpubqXXpqPIZoH07Dt0gZ0Y8H-cXlphmmkOUnaHXg2IqPNS41wPQLkuKEaMKojx7baI-I7r_JiAwxnS9BVvZi1VuYNX-wrsNZQi5OZKNrsUKeCDhs_9M1MPSYwUPPWL16VuuupME8QDCrCx9AnWNQzsBUvkA2-oXJ2hnZa7mKUfXLNctyyRPsqzsNqSKwXBzwnfAlxyouO3LkxGvZacX_84AtssXysn0xin1vM2QnEHoN9VZDXw" alt="Concrete Steps" class="w-12 h-12 rounded-sm object-cover bg-surface-container flex-shrink-0">
+              <div class="min-w-0 flex-1 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Concrete Steps</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Kaelen Voss · 4:06 · MP3</span>
+              </div>
+            </a>
+            <button type="button" aria-label="Track options for Concrete Steps" class="w-9 h-9 flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-[20px]">more_vert</span>
+            </button>
+          </li>
+
+          <li class="flex items-center gap-gutter-md">
+            <a href="../now-playing/NowPlaying.html" class="flex items-center gap-gutter-md flex-1 min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOAQCOxD0ewM4z9RNzlODBWH4Cy56Fi90E0c0glvP7k-Vsbz1hFLIFkovSfi14RxzmKMRyWchkcr60iuA7o8VxnZzmGvAJX8hpz2QrcOgaITFRqtDcms1OZZy58NYm_Q7AvTi7iP1I9eFltAyG7cZ7WIP-vu5eo8a-SU7UPRXzAjGnVCUD_dvXCevwRDVnrzChvwdaftpVWwnLPHGULexbP3J_DjTNaIQS32RybP-0nfkJQ47bo4Bd" alt="Phase Lock" class="w-12 h-12 rounded-sm object-cover bg-surface-container flex-shrink-0">
+              <div class="min-w-0 flex-1 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Phase Lock</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Anya Koval · 5:12 · FLAC</span>
+              </div>
+            </a>
+            <button type="button" aria-label="Track options for Phase Lock" class="w-9 h-9 flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-[20px]">more_vert</span>
+            </button>
+          </li>
+
+          <li class="flex items-center gap-gutter-md">
+            <a href="../now-playing/NowPlaying.html" class="flex items-center gap-gutter-md flex-1 min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAfiW7y7jKICkf9-LqfgjSHe0nftslvWHGFUkwdsSSD1eMweqh4BgdlwhbF-jNIGJzCzjO_vQqwG6rVfoMpEFfoR-ODekFsnpb8hjILtWOj95o6w5mflhnacBPt8O1SzM3Xa4aEARa9nrxJvsz36Jb-G791ZOJ8-0JenOloE1Q_7e03aBoDB-e-ZWI029kQZbUglJP9VoMnHogHasU1fTg7ngJ3kyHc2aowTWhp2i-Md4_Q9W_H2Q" alt="Tungsten Room" class="w-12 h-12 rounded-sm object-cover bg-surface-container flex-shrink-0">
+              <div class="min-w-0 flex-1 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Tungsten Room</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Nora Lind · 4:15 · WAV</span>
+              </div>
+            </a>
+            <button type="button" aria-label="Track options for Tungsten Room" class="w-9 h-9 flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-[20px]">more_vert</span>
+            </button>
+          </li>
+
+          <li class="flex items-center gap-gutter-md">
+            <a href="../now-playing/NowPlaying.html" class="flex items-center gap-gutter-md flex-1 min-w-0">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbHFrotWY8vmu6CmIdHyWZlS8fdQcjhGXEvzCE-oPr5kUdrWGrSSoNnbgR-vgrY2FJQnF4CO976S8SgJYhRLwypdTO39DyXjHiYTFj7YCffsPGvSyAZHmi4WE-fkPb9N5vA9Mfj2CEbSj7YsgCXHSSU0ajR--ZHiGkchZ1hxyMiyab3BqGSmOobpyH5qwFZgQE9_12ya9amt1cLUotoKmVGMTZRE0TJrD1nlSFo1r_-wITjeE_YAg" alt="Glass Harbor" class="w-12 h-12 rounded-sm object-cover bg-surface-container flex-shrink-0">
+              <div class="min-w-0 flex-1 flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Glass Harbor</span>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Soren Lind · 4:18 · FLAC</span>
+              </div>
+            </a>
+            <button type="button" aria-label="Track options for Glass Harbor" class="w-9 h-9 flex items-center justify-center text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-[20px]">more_vert</span>
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Albums Panel -->
+      <section id="panel-albums" class="lib-panel" hidden aria-label="Albums list">
+        <div class="grid grid-cols-2 gap-gutter-lg">
+          <a href="../now-playing/NowPlaying.html" class="flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5YPTRvxjDViY0e3HDRTj5j834L75jh9qSowFu-zSS2PuVThSsb5oG3TjQPcSuh9zPRfpdV1CzogfiYJhouZXXrNW3XIugXWpmjFhe18HNgCMa1tJBtmBf8pQy8o0l_JSal0d4gtE3Yfl1mKGJ49jneF4s9ISmo8V58IgrvP1wtrnBHrM4MVBpi5RtkGf_DoGzDThuLJ3szGjNpwZ18L1wfmcFXs7U-aSJf8QJFYgT3EzXxn2Vjy_b" alt="Solaris Drift" class="w-full aspect-square rounded object-cover bg-surface-container">
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Solaris Drift</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Marek Vance · 11 tracks</span>
+            </div>
+          </a>
+          <a href="../now-playing/NowPlaying.html" class="flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBRujUZpubqXXpqPIZoH07Dt0gZ0Y8H-cXlphmmkOUnaHXg2IqPNS41wPQLkuKEaMKojx7baI-I7r_JiAwxnS9BVvZi1VuYNX-wrsNZQi5OZKNrsUKeCDhs_9M1MPSYwUPPWL16VuuupME8QDCrCx9AnWNQzsBUvkA2-oXJ2hnZa7mKUfXLNctyyRPsqzsNqSKwXBzwnfAlxyouO3LkxGvZacX_84AtssXysn0xin1vM2QnEHoN9VZDXw" alt="Nocturne Sessions" class="w-full aspect-square rounded object-cover bg-surface-container">
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Nocturne Sessions</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Kaelen Voss · 14 tracks</span>
+            </div>
+          </a>
+          <a href="../now-playing/NowPlaying.html" class="flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbHFrotWY8vmu6CmIdHyWZlS8fdQcjhGXEvzCE-oPr5kUdrWGrSSoNnbgR-vgrY2FJQnF4CO976S8SgJYhRLwypdTO39DyXjHiYTFj7YCffsPGvSyAZHmi4WE-fkPb9N5vA9Mfj2CEbSj7YsgCXHSSU0ajR--ZHiGkchZ1hxyMiyab3BqGSmOobpyH5qwFZgQE9_12ya9amt1cLUotoKmVGMTZRE0TJrD1nlSFo1r_-wITjeE_YAg" alt="Basalt &amp; Mist" class="w-full aspect-square rounded object-cover bg-surface-container">
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Basalt &amp; Mist</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Soren Lind · 9 tracks</span>
+            </div>
+          </a>
+          <a href="../now-playing/NowPlaying.html" class="flex flex-col gap-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCjBfPhBDvWI6jwl7Wz45Jb3L0J4tij7wHaUKkugsKX3sQpgrshYG-b09cS0TMDAnGjsGgFZBxQAieMtwkautVP2ZPvIvrALnn5EdAo1l276ctojt9rokpjOXmTJVqdj8p7T5NV0OpWHI5W23KdHtVnKQM68-yj3ri8xTXCNqYp-1IWUC1NTYkI_8jnFDE0cpeGw436mD1jLXXumPtI5OgPor3oVH1x7tq0HqLTMijyXD--fn3c" alt="Wet Asphalt" class="w-full aspect-square rounded object-cover bg-surface-container">
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Wet Asphalt</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Juno Tape · 16 tracks</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Artists Panel -->
+      <section id="panel-artists" class="lib-panel" hidden aria-label="Artists list">
+        <ul class="flex flex-col gap-gutter-md">
+          <li class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5YPTRvxjDViY0e3HDRTj5j834L75jh9qSowFu-zSS2PuVThSsb5oG3TjQPcSuh9zPRfpdV1CzogfiYJhouZXXrNW3XIugXWpmjFhe18HNgCMa1tJBtmBf8pQy8o0l_JSal0d4gtE3Yfl1mKGJ49jneF4s9ISmo8V58IgrvP1wtrnBHrM4MVBpi5RtkGf_DoGzDThuLJ3szGjNpwZ18L1wfmcFXs7U-aSJf8QJFYgT3EzXxn2Vjy_b" alt="Marek Vance" class="w-12 h-12 rounded-full object-cover bg-surface-container flex-shrink-0">
+            <div class="min-w-0 flex-1 flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Marek Vance</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">3 albums · 31 tracks</span>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </li>
+          <li class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBRujUZpubqXXpqPIZoH07Dt0gZ0Y8H-cXlphmmkOUnaHXg2IqPNS41wPQLkuKEaMKojx7baI-I7r_JiAwxnS9BVvZi1VuYNX-wrsNZQi5OZKNrsUKeCDhs_9M1MPSYwUPPWL16VuuupME8QDCrCx9AnWNQzsBUvkA2-oXJ2hnZa7mKUfXLNctyyRPsqzsNqSKwXBzwnfAlxyouO3LkxGvZacX_84AtssXysn0xin1vM2QnEHoN9VZDXw" alt="Kaelen Voss" class="w-12 h-12 rounded-full object-cover bg-surface-container flex-shrink-0">
+            <div class="min-w-0 flex-1 flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Kaelen Voss</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">2 albums · 24 tracks</span>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </li>
+          <li class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDbHFrotWY8vmu6CmIdHyWZlS8fdQcjhGXEvzCE-oPr5kUdrWGrSSoNnbgR-vgrY2FJQnF4CO976S8SgJYhRLwypdTO39DyXjHiYTFj7YCffsPGvSyAZHmi4WE-fkPb9N5vA9Mfj2CEbSj7YsgCXHSSU0ajR--ZHiGkchZ1hxyMiyab3BqGSmOobpyH5qwFZgQE9_12ya9amt1cLUotoKmVGMTZRE0TJrD1nlSFo1r_-wITjeE_YAg" alt="Soren Lind" class="w-12 h-12 rounded-full object-cover bg-surface-container flex-shrink-0">
+            <div class="min-w-0 flex-1 flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Soren Lind</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">2 albums · 18 tracks</span>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Playlists Panel -->
+      <section id="panel-playlists" class="lib-panel" hidden aria-label="Playlists list">
+        <ul class="flex flex-col gap-gutter-md">
+          <li class="flex items-center gap-gutter-md">
+            <div class="w-12 h-12 rounded-sm bg-surface-container flex items-center justify-center flex-shrink-0">
+              <span class="material-symbols-outlined text-[22px] text-primary" style="font-variation-settings: &#39;FILL&#39; 1;">favorite</span>
+            </div>
+            <div class="min-w-0 flex-1 flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Liked Songs</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Playlist · 84 tracks</span>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </li>
+          <li class="flex items-center gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDOAQCOxD0ewM4z9RNzlODBWH4Cy56Fi90E0c0glvP7k-Vsbz1hFLIFkovSfi14RxzmKMRyWchkcr60iuA7o8VxnZzmGvAJX8hpz2QrcOgaITFRqtDcms1OZZy58NYm_Q7AvTi7iP1I9eFltAyG7cZ7WIP-vu5eo8a-SU7UPRXzAjGnVCUD_dvXCevwRDVnrzChvwdaftpVWwnLPHGULexbP3J_DjTNaIQS32RybP-0nfkJQ47bo4Bd" alt="Kinetic Form" class="w-12 h-12 rounded-sm object-cover bg-surface-container flex-shrink-0">
+            <div class="min-w-0 flex-1 flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Kinetic Form</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant tabular-nums">Playlist · 24 tracks</span>
+            </div>
+            <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">chevron_right</span>
+          </li>
+        </ul>
+      </section>
+
+    </main>
+
+    <!-- Persistent Mini Player + Bottom Navigation Shell -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-surface">
+      <!-- Mini Player -->
+      <div class="mx-gutter-sm mb-gutter-sm rounded bg-surface-container overflow-hidden">
+        <div class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm">
+          <a href="../now-playing/NowPlaying.html" class="flex items-center gap-gutter-md flex-1 min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5YPTRvxjDViY0e3HDRTj5j834L75jh9qSowFu-zSS2PuVThSsb5oG3TjQPcSuh9zPRfpdV1CzogfiYJhouZXXrNW3XIugXWpmjFhe18HNgCMa1tJBtmBf8pQy8o0l_JSal0d4gtE3Yfl1mKGJ49jneF4s9ISmo8V58IgrvP1wtrnBHrM4MVBpi5RtkGf_DoGzDThuLJ3szGjNpwZ18L1wfmcFXs7U-aSJf8QJFYgT3EzXxn2Vjy_b" alt="Now playing Solaris Drift" class="w-10 h-10 rounded-sm object-cover flex-shrink-0">
+            <div class="min-w-0 flex-1 flex flex-col">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface leading-tight">Solaris Drift</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant leading-tight">Marek Vance</span>
+            </div>
+          </a>
+          <button id="mini-play-btn" type="button" aria-label="Pause playback" class="w-10 h-10 rounded-full flex items-center justify-center text-primary hover:opacity-80 transition-opacity duration-state-change">
+            <span id="mini-play-icon" class="material-symbols-outlined text-[26px]" style="font-variation-settings: &#39;FILL&#39; 1;">pause</span>
+          </button>
+        </div>
+        <div class="w-full h-1 bg-outline">
+          <div class="h-full bg-primary w-[38%]"></div>
+        </div>
+      </div>
+
+      <!-- Bottom Navigation -->
+      <nav aria-label="Primary navigation" class="border-t border-outline bg-surface px-2 py-2">
+        <ul class="grid grid-cols-4 items-center">
+          <li>
+            <a href="../home/Home.html" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-[22px]">home</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="../search/Search.html" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-[22px]">search</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Search</span>
+            </a>
+          </li>
+          <li>
+            <a href="../library/YourLibrary.html" aria-current="page" class="flex flex-col items-center gap-1 py-1 text-primary">
+              <span class="material-symbols-outlined text-[22px]">library_music</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Your Library</span>
+            </a>
+          </li>
+          <li>
+            <a href="../profile/ProfileSettings.html" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-[22px]">person</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Profile</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+  </div>
+
+  <script>
+    const tabs = document.querySelectorAll('.lib-tab');
+    const panels = document.querySelectorAll('.lib-panel');
+    const countEl = document.getElementById('lib-count');
+    const tabCounts = {
+      songs: '1,248 songs',
+      albums: '86 albums',
+      artists: '42 artists',
+      playlists: '9 playlists'
+    };
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const target = tab.dataset.tab;
+        tabs.forEach(t => {
+          const active = t === tab;
+          t.setAttribute('aria-selected', active ? 'true' : 'false');
+          t.classList.toggle('bg-primary', active);
+          t.classList.toggle('text-on-primary', active);
+          t.classList.toggle('bg-surface-container', !active);
+          t.classList.toggle('text-on-surface', !active);
+        });
+        panels.forEach(p => {
+          p.hidden = p.id !== `panel-${target}`;
+        });
+        countEl.textContent = tabCounts[target] || '';
+      });
+    });
+
+    const scanBtn = document.getElementById('scan-folder-btn');
+    const scanLabel = document.getElementById('scan-btn-label');
+    const scanStatus = document.getElementById('scan-status-text');
+    scanBtn?.addEventListener('click', () => {
+      scanLabel.textContent = 'Scanning...';
+      scanBtn.disabled = true;
+      setTimeout(() => {
+        scanLabel.textContent = 'Scan folder';
+        scanBtn.disabled = false;
+        scanStatus.textContent = '1,248 tracks organized · Scanned just now';
+      }, 900);
+    });
+
+    const sortBtn = document.getElementById('sort-toggle-btn');
+    const sortLabel = document.getElementById('sort-label');
+    const sortModes = ['Recently added', 'A–Z title', 'Artist', 'Duration'];
+    let sortIdx = 0;
+    sortBtn?.addEventListener('click', () => {
+      sortIdx = (sortIdx + 1) % sortModes.length;
+      sortLabel.textContent = sortModes[sortIdx];
+    });
+
+    const miniBtn = document.getElementById('mini-play-btn');
+    const miniIcon = document.getElementById('mini-play-icon');
+    let isPlaying = true;
+    miniBtn?.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      miniIcon.textContent = isPlaying ? 'pause' : 'play_arrow';
+      miniBtn.setAttribute('aria-label', isPlaying ? 'Pause playback' : 'Resume playback');
+    });
+  </script>
+
+
+</body></html>

@@ -1,0 +1,74 @@
+com.volt.music.app-navigation-common-ktx-2.8.5-0 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/05e34d7bece9a605177d071dddfa8bd9/transformed/navigation-common-ktx-2.8.5/res
+com.volt.music.app-lifecycle-runtime-compose-release-1 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/0e8759c2ccb9da119f37c69c2bf10bbe/transformed/lifecycle-runtime-compose-release/res
+com.volt.music.app-animation-release-2 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/0f453a66e83b612776500c8b33bce0a7/transformed/animation-release/res
+com.volt.music.app-customview-poolingcontainer-1.0.0-3 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/11c66678b0702726f7bafe64ade08930/transformed/customview-poolingcontainer-1.0.0/res
+com.volt.music.app-animation-core-release-4 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/137d8eb2822f3343916f878ccf01773e/transformed/animation-core-release/res
+com.volt.music.app-ui-graphics-release-5 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/18613f784a33c6b077f218f70b305337/transformed/ui-graphics-release/res
+com.volt.music.app-runtime-release-6 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/1b484ca24a4001379fc36635dbdb40c6/transformed/runtime-release/res
+com.volt.music.app-ui-test-manifest-1.7.6-7 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/1d5a78bebef43f62b279eb046c29fac0/transformed/ui-test-manifest-1.7.6/res
+com.volt.music.app-emoji2-1.3.0-8 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/1edd9d4084203d8629b937ddcd55a139/transformed/emoji2-1.3.0/res
+com.volt.music.app-media3-exoplayer-1.5.1-9 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/1f345b549d9882de3669076699ce7a55/transformed/media3-exoplayer-1.5.1/res
+com.volt.music.app-ui-tooling-preview-release-10 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/20521294b8f674597fdec597f0dddad7/transformed/ui-tooling-preview-release/res
+com.volt.music.app-datastore-preferences-release-11 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/2324bc0f3af6e9d547db60e5b88003cb/transformed/datastore-preferences-release/res
+com.volt.music.app-lifecycle-livedata-core-ktx-2.8.7-12 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/2a768c23f2167b4c279dafaf4e06fed4/transformed/lifecycle-livedata-core-ktx-2.8.7/res
+com.volt.music.app-material-icons-extended-release-13 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/2b3ac91f16037d3693503652ecb18651/transformed/material-icons-extended-release/res
+com.volt.music.app-datastore-release-14 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/3506591c00a1c0e9e8f039d0e3d817d8/transformed/datastore-release/res
+com.volt.music.app-startup-runtime-1.1.1-15 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/356b644691060e1cbb1569a35d8636d7/transformed/startup-runtime-1.1.1/res
+com.volt.music.app-ui-util-release-16 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/363f9a9163a2cdb3aa90cd93d417f933/transformed/ui-util-release/res
+com.volt.music.app-core-1.15.0-17 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/36ee18dccc682b99c709e531128611d3/transformed/core-1.15.0/res
+com.volt.music.app-navigation-compose-2.8.5-18 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/3881e2155f35ab4fabf1587abaecdd68/transformed/navigation-compose-2.8.5/res
+com.volt.music.app-lifecycle-viewmodel-savedstate-2.8.7-19 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/3b66d06f03b65a83810c7a4a9526b265/transformed/lifecycle-viewmodel-savedstate-2.8.7/res
+com.volt.music.app-runtime-saveable-release-20 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/407255c80e5ded59fad8de24b7cd1386/transformed/runtime-saveable-release/res
+com.volt.music.app-foundation-release-21 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/49454a9909ad20ddbebbacae92db8eb3/transformed/foundation-release/res
+com.volt.music.app-ui-tooling-data-release-22 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/4b27b6331a52a585166580c3e5012a68/transformed/ui-tooling-data-release/res
+com.volt.music.app-ui-text-release-23 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/52f32e779e6e32396efd2d5ffb523e26/transformed/ui-text-release/res
+com.volt.music.app-core-runtime-2.2.0-24 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/5623b314c9122a33de6624a2707b8e58/transformed/core-runtime-2.2.0/res
+com.volt.music.app-material3-release-25 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/5656714a066fc47372d4f801bdfd8c2d/transformed/material3-release/res
+com.volt.music.app-room-runtime-2.6.1-26 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/57ad2c2e4be340987fa5e4b320b0df4f/transformed/room-runtime-2.6.1/res
+com.volt.music.app-activity-ktx-1.9.3-27 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/6181f1648c7c671f167b15f19b4e90d4/transformed/activity-ktx-1.9.3/res
+com.volt.music.app-core-ktx-1.15.0-28 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/627f05fa11b9e36fe354275fa943f1e4/transformed/core-ktx-1.15.0/res
+com.volt.music.app-foundation-layout-release-29 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/6660e08b8d43b791366a36e8d10348bc/transformed/foundation-layout-release/res
+com.volt.music.app-lifecycle-livedata-2.8.7-30 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/6b4061915f039d79cdcea188539e898c/transformed/lifecycle-livedata-2.8.7/res
+com.volt.music.app-ui-unit-release-31 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/74035595800255eff5328fb2832d1bdb/transformed/ui-unit-release/res
+com.volt.music.app-lifecycle-viewmodel-release-32 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/7cd92a1df96bb9df18ca53f875876ead/transformed/lifecycle-viewmodel-release/res
+com.volt.music.app-lifecycle-runtime-release-33 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/80df7c29d906314eda19f4dfa6f9aa5a/transformed/lifecycle-runtime-release/res
+com.volt.music.app-annotation-experimental-1.4.1-34 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/8131c58a16460c48c337d9d9e7618bfd/transformed/annotation-experimental-1.4.1/res
+com.volt.music.app-appcompat-resources-1.6.1-35 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/83d3ae859f8b6e7d343acb7ad26bcc63/transformed/appcompat-resources-1.6.1/res
+com.volt.music.app-tracing-1.2.0-36 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/84158c5074789e9337cb7dcd629187bb/transformed/tracing-1.2.0/res
+com.volt.music.app-room-ktx-2.6.1-37 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/8a492e943fece7d1da301998f76eec3e/transformed/room-ktx-2.6.1/res
+com.volt.music.app-hilt-navigation-compose-1.2.0-38 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/8dfc355eb9dfece64a097db5472292f8/transformed/hilt-navigation-compose-1.2.0/res
+com.volt.music.app-lifecycle-viewmodel-compose-release-39 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/8e8927676b80e8f19aa584beb4bcf368/transformed/lifecycle-viewmodel-compose-release/res
+com.volt.music.app-navigation-common-2.8.5-40 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/919e3f8fc79472845369a92af9e8d801/transformed/navigation-common-2.8.5/res
+com.volt.music.app-material-release-41 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/96a0f8ddc82a44f1d363faa0721450a2/transformed/material-release/res
+com.volt.music.app-sqlite-2.4.0-42 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/a32e587722cadb1e4148b2190f7cf99f/transformed/sqlite-2.4.0/res
+com.volt.music.app-hilt-navigation-1.2.0-43 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/ac65be58948ebb872fbaaf9d4ebdca61/transformed/hilt-navigation-1.2.0/res
+com.volt.music.app-lifecycle-runtime-ktx-release-44 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/ae463b2d4e82ac04b7fcb82a52ea6d0c/transformed/lifecycle-runtime-ktx-release/res
+com.volt.music.app-savedstate-ktx-1.2.1-45 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/affee805595fcb1fe86233274e5c1397/transformed/savedstate-ktx-1.2.1/res
+com.volt.music.app-graphics-path-1.0.1-46 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/b2776e187b6157e816226b08c859ce58/transformed/graphics-path-1.0.1/res
+com.volt.music.app-activity-1.9.3-47 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/bcaebb8ab0255e60985b488b6230c26d/transformed/activity-1.9.3/res
+com.volt.music.app-media-1.7.0-48 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/bdaa047c5ca82b0a281aba414c49d57e/transformed/media-1.7.0/res
+com.volt.music.app-lifecycle-viewmodel-ktx-2.8.7-49 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/bf500405507048b1cc176c489398b0a7/transformed/lifecycle-viewmodel-ktx-2.8.7/res
+com.volt.music.app-profileinstaller-1.3.1-50 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/c2137fe6f780ff10c10b8b7fdd136c75/transformed/profileinstaller-1.3.1/res
+com.volt.music.app-activity-compose-1.9.3-51 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/c67b3c9f3d41324f0f03fc25a9458ced/transformed/activity-compose-1.9.3/res
+com.volt.music.app-lifecycle-process-2.8.7-52 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/cd9ca91cfff0d131bb93c35809ac54a0/transformed/lifecycle-process-2.8.7/res
+com.volt.music.app-savedstate-1.2.1-53 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/cf65703cd185591cae9f8f11cbb1d14f/transformed/savedstate-1.2.1/res
+com.volt.music.app-ui-geometry-release-54 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/d02fd844266805f7f8eb560a76aff58b/transformed/ui-geometry-release/res
+com.volt.music.app-ui-release-55 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/d1361b3e8d394b06b13c9fb93a3b2f0b/transformed/ui-release/res
+com.volt.music.app-datastore-core-release-56 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/d9ee2c8b05c156c33b89a26cbfcb011d/transformed/datastore-core-release/res
+com.volt.music.app-media3-session-1.5.1-57 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/ded7199381e69bc526ae571bf6a0c25a/transformed/media3-session-1.5.1/res
+com.volt.music.app-material-icons-core-release-58 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/df2993d527f6a152dfa7c15f9afb569b/transformed/material-icons-core-release/res
+com.volt.music.app-material-ripple-release-59 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/df6020e058c5110e19bbc41cdc40a2e9/transformed/material-ripple-release/res
+com.volt.music.app-fragment-1.5.1-60 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/e6b32fc837869f25eb75b9f8aa9c5e28/transformed/fragment-1.5.1/res
+com.volt.music.app-ui-tooling-release-61 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/ec1f088aaafa320977b09f6fb2260a3f/transformed/ui-tooling-release/res
+com.volt.music.app-sqlite-framework-2.4.0-62 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/ef7908a0ca88a2f1861c75b2706b9697/transformed/sqlite-framework-2.4.0/res
+com.volt.music.app-lifecycle-livedata-core-2.8.7-63 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/f5729fb83706d2ea8afeed75e5480440/transformed/lifecycle-livedata-core-2.8.7/res
+com.volt.music.app-coil-base-2.7.0-64 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/fb2c54744a02db3059f3d7b3a5f6ac97/transformed/coil-base-2.7.0/res
+com.volt.music.app-navigation-runtime-ktx-2.8.5-65 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/fcb9f0acc575d0acf0f946f09b5eb628/transformed/navigation-runtime-ktx-2.8.5/res
+com.volt.music.app-navigation-runtime-2.8.5-66 /home/aliiakbarkhan/.gradle/caches/8.11.1/transforms/ff21b562293c60e4677c99d5cccd801b/transformed/navigation-runtime-2.8.5/res
+com.volt.music.app-pngs-67 /mnt/E67270F57270CC35/NEW PROGRAMMING/music app/app/build/generated/res/pngs/debug
+com.volt.music.app-resValues-68 /mnt/E67270F57270CC35/NEW PROGRAMMING/music app/app/build/generated/res/resValues/debug
+com.volt.music.app-packageDebugResources-69 /mnt/E67270F57270CC35/NEW PROGRAMMING/music app/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.volt.music.app-packageDebugResources-70 /mnt/E67270F57270CC35/NEW PROGRAMMING/music app/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.volt.music.app-debug-71 /mnt/E67270F57270CC35/NEW PROGRAMMING/music app/app/build/intermediates/merged_res/debug/mergeDebugResources
+com.volt.music.app-debug-72 /mnt/E67270F57270CC35/NEW PROGRAMMING/music app/app/src/debug/res
+com.volt.music.app-main-73 /mnt/E67270F57270CC35/NEW PROGRAMMING/music app/app/src/main/res

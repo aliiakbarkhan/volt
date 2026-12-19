@@ -1,0 +1,13 @@
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.MainRootViewModel
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.MainRootViewModel
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.screens.home.HomeViewModel
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.screens.home.HomeViewModel
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.screens.library.AlbumDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.screens.library.AlbumDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.screens.library.ArtistDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.screens.library.ArtistDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.screens.library.LikedSongsViewModel
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.screens.library.LikedSongsViewModel
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.screens.library.PlaylistDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.screens.library.PlaylistDetailViewModel
+-keep,allowobfuscation,allowshrinking class com.volt.music.ui.screens.library.YourLibraryViewModel

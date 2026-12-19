@@ -1,0 +1,299 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile &amp; Settings — Volt</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#FFD600',
+        'on-primary': '#080808',
+        'secondary': '#171717',
+        'on-secondary': '#FFFFFF',
+        'tertiary': '#A3A3A3',
+        'on-tertiary': '#080808',
+        'surface': '#080808',
+        'on-surface': '#FFFFFF',
+        'surface-container': '#171717',
+        'on-surface-container': '#FFFFFF',
+        'on-surface-variant': '#A3A3A3',
+        'outline': '#262626',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'headline': ['"Inter"', 'sans-serif'],
+        'title': ['"Inter"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.3px', fontWeight: '600' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-surface flex flex-col relative pb-[140px]" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="px-page-margin pt-6 pb-4">
+      <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Profile &amp; Settings</h1>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin flex flex-col gap-gutter-xl">
+
+      <!-- User Profile Section -->
+      <section class="flex items-center gap-gutter-lg" aria-label="User profile">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrCJMMQTNaIfus6KWNoBw27TRDC0KOdFQmscyR4JMV4Of3HpNAosevh6dWyi2dEBaiFEylwA8Stj-r6DAxED6Hk7YZ6myVPemRQDWuHmTsVFwWgrRf23HKjghMrkKL8r0KlGdX8KGJxjwK4aH6u5Hbxcxq4D_wFpz6kFq_jSqcsdDvAasi0wN0Z5D-GnNNQoLRoJMab1YIuvrWt1zL7-mTLxtC8B1WhjQXROOUVMFe8ZvzXBCw8sAti8c68" alt="Alex Mercer" class="w-16 h-16 rounded-full object-cover bg-surface-container flex-shrink-0">
+        <div class="flex flex-col gap-0.5">
+          <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Alex Mercer</h2>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Personal offline library · Local device</p>
+        </div>
+      </section>
+
+      <!-- Music Library Information -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="lib-info-heading">
+        <h2 id="lib-info-heading" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Library overview</h2>
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <div class="rounded-md bg-surface-container p-3 flex flex-col gap-0.5">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">1,248</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Songs</span>
+          </div>
+          <div class="rounded-md bg-surface-container p-3 flex flex-col gap-0.5">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">86</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Albums</span>
+          </div>
+          <div class="rounded-md bg-surface-container p-3 flex flex-col gap-0.5">
+            <span data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface tabular-nums">18.4 GB</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Storage</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected Music Folder -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="folder-settings-heading">
+        <h2 id="folder-settings-heading" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Selected music folder</h2>
+        <div class="rounded-md bg-surface-container p-4 flex items-center justify-between gap-gutter-md">
+          <div class="flex items-center gap-gutter-md min-w-0">
+            <span class="material-symbols-outlined text-[22px] text-primary flex-shrink-0" aria-hidden="true">folder</span>
+            <div class="min-w-0 flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface break-all">/storage/emulated/0/Music</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Last scanned today, 8:42 AM</span>
+            </div>
+          </div>
+          <a href="../library/YourLibrary.html" class="rounded-full bg-surface px-3 py-1.5 font-label text-label-sm text-on-surface hover:text-primary flex-shrink-0">Change</a>
+        </div>
+      </section>
+
+      <!-- Audio & Playback Settings -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="audio-settings-heading">
+        <h2 id="audio-settings-heading" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Audio &amp; playback</h2>
+        <!-- COMPONENT: list-trailing-action -->
+        <ul data-component-id="list-trailing-action" data-component-type="list" data-component-variant="with-trailing-action" class="rounded-md bg-surface-container divide-y divide-outline">
+          <li class="flex items-center justify-between gap-gutter-md px-4 py-3.5">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">all_inclusive</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Gapless playback</span>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="Toggle gapless playback" class="setting-switch w-11 h-6 rounded-full bg-primary p-0.5 flex items-center justify-end transition-colors duration-state-change">
+              <span class="w-5 h-5 rounded-full bg-on-primary block"></span>
+            </button>
+          </li>
+
+          <li class="flex items-center justify-between gap-gutter-md px-4 py-3.5">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">equalizer</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Equalizer</span>
+            </div>
+            <div class="flex items-center gap-1 text-on-surface-variant">
+              <span data-design-text-token="body-sm" class="font-body text-body-sm">Flat</span>
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">chevron_right</span>
+            </div>
+          </li>
+
+          <li class="flex items-center justify-between gap-gutter-md px-4 py-3.5">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">volume_up</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">ReplayGain normalization</span>
+            </div>
+            <button type="button" role="switch" aria-checked="false" aria-label="Toggle ReplayGain normalization" class="setting-switch w-11 h-6 rounded-full bg-outline p-0.5 flex items-center justify-start transition-colors duration-state-change">
+              <span class="w-5 h-5 rounded-full bg-on-surface-variant block"></span>
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Theme Settings -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="theme-settings-heading">
+        <h2 id="theme-settings-heading" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">Appearance</h2>
+        <ul class="rounded-md bg-surface-container divide-y divide-outline">
+          <li class="flex items-center justify-between gap-gutter-md px-4 py-3.5">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[20px] text-primary" aria-hidden="true">palette</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Accent color</span>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="w-4 h-4 rounded-full bg-primary block" aria-hidden="true"></span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Electric Yellow</span>
+            </div>
+          </li>
+          <li class="flex items-center justify-between gap-gutter-md px-4 py-3.5">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">dark_mode</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">OLED Deep Black</span>
+            </div>
+            <button type="button" role="switch" aria-checked="true" aria-label="Toggle OLED Deep Black" class="setting-switch w-11 h-6 rounded-full bg-primary p-0.5 flex items-center justify-end transition-colors duration-state-change">
+              <span class="w-5 h-5 rounded-full bg-on-primary block"></span>
+            </button>
+          </li>
+        </ul>
+      </section>
+
+      <!-- App Information -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="app-info-heading">
+        <h2 id="app-info-heading" data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">About</h2>
+        <div class="rounded-md bg-surface-container p-4 flex items-center justify-between">
+          <div class="flex flex-col gap-0.5">
+            <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Volt Music Player</span>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">v2.4.0 · Offline-only · No ads</span>
+          </div>
+          <span class="material-symbols-outlined text-[20px] text-on-surface-variant" aria-hidden="true">info</span>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Persistent Mini Player + Bottom Navigation Shell -->
+    <div class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] z-30 bg-surface">
+      <!-- Mini Player -->
+      <div class="mx-gutter-sm mb-gutter-sm rounded bg-surface-container overflow-hidden">
+        <div class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm">
+          <a href="../now-playing/NowPlaying.html" class="flex items-center gap-gutter-md flex-1 min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB5YPTRvxjDViY0e3HDRTj5j834L75jh9qSowFu-zSS2PuVThSsb5oG3TjQPcSuh9zPRfpdV1CzogfiYJhouZXXrNW3XIugXWpmjFhe18HNgCMa1tJBtmBf8pQy8o0l_JSal0d4gtE3Yfl1mKGJ49jneF4s9ISmo8V58IgrvP1wtrnBHrM4MVBpi5RtkGf_DoGzDThuLJ3szGjNpwZ18L1wfmcFXs7U-aSJf8QJFYgT3EzXxn2Vjy_b" alt="Now playing Solaris Drift" class="w-10 h-10 rounded-sm object-cover flex-shrink-0">
+            <div class="min-w-0 flex-1 flex flex-col">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg text-on-surface leading-tight">Solaris Drift</span>
+              <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant leading-tight">Marek Vance</span>
+            </div>
+          </a>
+          <button id="mini-play-btn" type="button" aria-label="Pause playback" class="w-10 h-10 rounded-full flex items-center justify-center text-primary hover:opacity-80 transition-opacity duration-state-change">
+            <span id="mini-play-icon" class="material-symbols-outlined text-[26px]" style="font-variation-settings: &#39;FILL&#39; 1;">pause</span>
+          </button>
+        </div>
+        <div class="w-full h-1 bg-outline">
+          <div class="h-full bg-primary w-[38%]"></div>
+        </div>
+      </div>
+
+      <!-- Bottom Navigation -->
+      <nav aria-label="Primary navigation" class="border-t border-outline bg-surface px-2 py-2">
+        <ul class="grid grid-cols-4 items-center">
+          <li>
+            <a href="../home/Home.html" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-[22px]">home</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Home</span>
+            </a>
+          </li>
+          <li>
+            <a href="../search/Search.html" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-[22px]">search</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Search</span>
+            </a>
+          </li>
+          <li>
+            <a href="../library/YourLibrary.html" class="flex flex-col items-center gap-1 py-1 text-on-surface-variant hover:text-on-surface">
+              <span class="material-symbols-outlined text-[22px]">library_music</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Your Library</span>
+            </a>
+          </li>
+          <li>
+            <a href="../profile/ProfileSettings.html" aria-current="page" class="flex flex-col items-center gap-1 py-1 text-primary">
+              <span class="material-symbols-outlined text-[22px]">person</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm">Profile</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+  </div>
+
+  <script>
+    document.querySelectorAll('.setting-switch').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const isChecked = btn.getAttribute('aria-checked') === 'true';
+        const next = !isChecked;
+        btn.setAttribute('aria-checked', next ? 'true' : 'false');
+        btn.classList.toggle('bg-primary', next);
+        btn.classList.toggle('justify-end', next);
+        btn.classList.toggle('bg-outline', !next);
+        btn.classList.toggle('justify-start', !next);
+        const knob = btn.querySelector('span');
+        knob.classList.toggle('bg-on-primary', next);
+        knob.classList.toggle('bg-on-surface-variant', !next);
+      });
+    });
+
+    const miniBtn = document.getElementById('mini-play-btn');
+    const miniIcon = document.getElementById('mini-play-icon');
+    let isPlaying = true;
+    miniBtn?.addEventListener('click', () => {
+      isPlaying = !isPlaying;
+      miniIcon.textContent = isPlaying ? 'pause' : 'play_arrow';
+      miniBtn.setAttribute('aria-label', isPlaying ? 'Pause playback' : 'Resume playback');
+    });
+  </script>
+
+
+</body></html>
